@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-light: #f8fafc;
+    --bg-dark: #0f172a;
+    --text-light: #1e293b;
+    --text-dark: #e2e8f0;
+  }
+
+  body {
+    @apply bg-[var(--bg-light)] text-[var(--text-light)] transition-colors duration-500;
+  }
+
+  .dark body {
+    @apply bg-[var(--bg-dark)] text-[var(--text-dark)];
+  }
+}
